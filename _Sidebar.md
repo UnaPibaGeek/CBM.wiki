@@ -9,3 +9,4 @@
   * [Restore an attack template](https://github.com/UnaPibaGeek/CBM/wiki/Restore-an-attack-template)  
 * [**Advanced Setup**](https://github.com/UnaPibaGeek/CBM/wiki/Advanced-Setup)  
   * [Tel-Number filter](https://github.com/UnaPibaGeek/CBM/wiki/Tel-Number-filter)  
+  * [Stop command](https://github.com/UnaPibaGeek/CBM/wiki/Stop-command)  
