@@ -1,1 +1,1 @@
-EDIT
+By enabling the STOP command you will able to stopping the current CAN frame injection by sending "STOP" to The Bicho via SMS.
