@@ -5,4 +5,5 @@
 * [**Connect to The Bicho**](https://github.com/UnaPibaGeek/CBM/wiki/Connect-to-The-Bicho)  
 * [**Basic Setup**](https://github.com/UnaPibaGeek/CBM/wiki/Basic-Setup)  
   * [Setup the CAN frames](https://github.com/UnaPibaGeek/CBM/wiki/Setup-the-CAN-frames)  
+  * [Save an attack template](https://github.com/UnaPibaGeek/CBM/wiki/Save-an-attack-template)  
   * [Restore an attack template](https://github.com/UnaPibaGeek/CBM/wiki/Restore-an-attack-template)  
