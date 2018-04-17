@@ -12,3 +12,4 @@
   * [Stop command](https://github.com/UnaPibaGeek/CBM/wiki/Stop-command)  
 * [**Advanced Features**](https://github.com/UnaPibaGeek/CBM/wiki/Advanced-Features)  
   * [Kill ECU](https://github.com/UnaPibaGeek/CBM/wiki/Kill-ECU)  
+  * [Frame](https://github.com/UnaPibaGeek/CBM/wiki/Frame)  
