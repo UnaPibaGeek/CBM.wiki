@@ -14,3 +14,4 @@
   * [Kill ECU](https://github.com/UnaPibaGeek/CBM/wiki/Kill-ECU)  
   * [Frame](https://github.com/UnaPibaGeek/CBM/wiki/Frame)  
   * [GPS](https://github.com/UnaPibaGeek/CBM/wiki/GPS)  
+* [**Write The Bicho memory**](https://github.com/UnaPibaGeek/CBM/wiki/Write-The-Bicho-memory)  
