@@ -8,3 +8,4 @@
   * [Save an attack template](https://github.com/UnaPibaGeek/CBM/wiki/Save-an-attack-template)  
   * [Restore an attack template](https://github.com/UnaPibaGeek/CBM/wiki/Restore-an-attack-template)  
 * [**Advanced Setup**](https://github.com/UnaPibaGeek/CBM/wiki/Advanced-Setup)  
+  * [Tel-Number filter](https://github.com/UnaPibaGeek/CBM/wiki/Tel-Number-filter)  
