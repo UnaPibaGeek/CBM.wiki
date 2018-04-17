@@ -2,3 +2,4 @@
   * [Compiling from source code](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
   * [Running on Linux](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
   * [Running on Windows](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
+* [Connect to The Bicho](https://github.com/UnaPibaGeek/CBM/wiki/Connect-to-The-Bicho)  
