@@ -13,3 +13,4 @@
 * [**Advanced Features**](https://github.com/UnaPibaGeek/CBM/wiki/Advanced-Features)  
   * [Kill ECU](https://github.com/UnaPibaGeek/CBM/wiki/Kill-ECU)  
   * [Frame](https://github.com/UnaPibaGeek/CBM/wiki/Frame)  
+  * [GPS](https://github.com/UnaPibaGeek/CBM/wiki/GPS)  
