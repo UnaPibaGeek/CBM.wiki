@@ -4,3 +4,4 @@
   * [Running on Windows](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
 * [**Connect to The Bicho**](https://github.com/UnaPibaGeek/CBM/wiki/Connect-to-The-Bicho)  
 * [**Basic Setup**](https://github.com/UnaPibaGeek/CBM/wiki/Basic-Setup)  
+  * [Setup the CAN frames](https://github.com/UnaPibaGeek/CBM/wiki/Setup-the-CAN-frames)  
