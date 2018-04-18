@@ -1,1 +1,2 @@
-EDIT
+After you have finished of setting up all the CAN frames and features, you have to write them into The Bicho memory.
+If you've already Connected The Bicho to the Car Backdoor Maker, the only thing you have to do is press the Write button, or what is the same: go to Tools -> Write Backdoor Memory.
