@@ -4,8 +4,8 @@ In this wiki you will find the following useful documentation:
 
 * [**Installation**](https://github.com/UnaPibaGeek/CBM/wiki/Installation)  
   * [Compiling from source code](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
-  * [Running on Linux](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
-  * [Running on Windows](https://github.com/UnaPibaGeek/CBM/wiki/Compiling-from-source-code)  
+  * [Running on Linux](https://github.com/UnaPibaGeek/CBM/wiki/Running-on-Linux)  
+  * [Running on Windows](https://github.com/UnaPibaGeek/CBM/wiki/Running-on-Windows)  
 * [**Connect to The Bicho**](https://github.com/UnaPibaGeek/CBM/wiki/Connect-to-The-Bicho)  
 * [**Basic Setup**](https://github.com/UnaPibaGeek/CBM/wiki/Basic-Setup)  
   * [Setup the CAN frames](https://github.com/UnaPibaGeek/CBM/wiki/Setup-the-CAN-frames)  
@@ -19,4 +19,4 @@ In this wiki you will find the following useful documentation:
   * [Frame](https://github.com/UnaPibaGeek/CBM/wiki/Frame)  
   * [GPS](https://github.com/UnaPibaGeek/CBM/wiki/GPS)  
 * [**Write The Bicho memory**](https://github.com/UnaPibaGeek/CBM/wiki/Write-The-Bicho-memory)  
-* [**Check for updates**](https://github.com/UnaPibaGeek/CBM/wiki/Check-for-updates)  
+* [**Check for updates**](https://github.com/UnaPibaGeek/CBM/wiki/Check-for-updates)   
