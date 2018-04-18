@@ -2,4 +2,4 @@ After you have finished of setting up all the CAN frames and features, you have 
 
 If you've already [connected The Bicho to the Car Backdoor Maker](https://github.com/UnaPibaGeek/CBM/wiki/Connect-to-The-Bicho), the only thing you have to do is press the _Write_ button, or what is the same: go to _Tools -> Write Backdoor Memory_.
 
-After press Write button, the Car Backdoor Maker will start to write The Bicho memory, it will take a few seconds. When it finish, you will see the "READY" message and the progress bar will be at 100%.
+After press _Write_ button, the Car Backdoor Maker will start writing The Bicho memory, it will take a few seconds. When it finish, you will see the "READY" message and the progress bar will be at 100%.
