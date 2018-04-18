@@ -12,3 +12,9 @@ $ sudo cp *.ttf /usr/local/share/fonts
 $ sudo fc-cache -fv
 $ cd .. && ./CBM
 ```
+
+<p align="center">
+  <img src="http://www.semecayounexploit.com/CBM-THEBICHO/cbm-off.png" />
+</p>
+
+Enjoy!
