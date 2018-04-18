@@ -4,4 +4,4 @@ If you've already [connected The Bicho to the Car Backdoor Maker](https://github
 
 After press _Write_ button, the Car Backdoor Maker will start writing The Bicho memory, it will take a few seconds. When it finish, you will see the "READY" message and the progress bar will be at 100%.
 
-Now you can press Disconnect and go to [Backdoor a car](https://github.com/UnaPibaGeek/thebicho/wiki/Backdoor-a-car) ;-).
+Now you can press _Disconnect_ and go to [Backdoor a car](https://github.com/UnaPibaGeek/thebicho/wiki/Backdoor-a-car) ;-).
