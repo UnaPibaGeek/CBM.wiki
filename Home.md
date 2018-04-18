@@ -1,4 +1,4 @@
-The Car Backdoor Maker is a software for making attack templates and load them into [TheBicho](https://github.com/UnaPibaGeek/thebicho/). 
+The Car Backdoor Maker is a software for making attack templates and load them into [The Bicho](https://github.com/UnaPibaGeek/thebicho/). 
 
 In this wiki you will find the following useful documentation:
 
