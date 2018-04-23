@@ -8,7 +8,7 @@ After that, connect The Bicho to an USB port of your computer.
 Open the Car Backdoor Maker software and press the _Connect_ button, or what is the same: go to _Tools -> Connect_.
 
 <p align="center">
-  <img src="http://www.semecayounexploit.com/CBM-THEBICHO/cbm-connected.JPG" />
+  <img src="http://www.semecayounexploit.com/CBM-THEBICHO/cbm-connected.png" />
 </p>
 
 Verify that the red light stays on, that means it's connected correctly.
