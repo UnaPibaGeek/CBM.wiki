@@ -3,7 +3,7 @@ Inside the src folder of this github repository, you will find the source code o
 After downloading and installing Qt Creator, open the _CBM.pro_ file, this will load the project in your Qt. 
 
 <p align="center">
-  <img src="http://www.semecayounexploit.com/CBM-THEBICHO/cbm-install-1.png" />
+  <img src="https://www.semecayounexploit.com/CBM-THEBICHO/cbm-install-1.png" />
 </p>
 
 On the Qt menu, go to _Build -> Build Project "CBM"_. 
