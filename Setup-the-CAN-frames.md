@@ -3,7 +3,7 @@ You can setup until five CAN frames with their respective SMS command. A CAN fra
 Below you can see an example of CAN frames configuration:
 
 <p align="center">
-  <img src="http://www.semecayounexploit.com/CBM-THEBICHO/cbm-canframes-setup.png" />
+  <img src="https://www.semecayounexploit.com/CBM-THEBICHO/cbm-canframes-setup.png" />
 </p>
 
 In this case, for example, if you send the command "LAON" to The Bicho, it will start injecting the first CAN frame defined.
